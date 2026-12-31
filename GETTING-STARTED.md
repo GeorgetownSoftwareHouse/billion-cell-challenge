@@ -116,13 +116,12 @@ Flow runs your compiled model in the cloud, with no row limit. You test your mod
 
 ## Getting help
 
-Ask questions in public so everyone benefits from the answers. GSH staff answer in the Q&A group within one business day.
+Ask questions in public so everyone benefits from the answers. Entrants are spread across many time zones, so support is written rather than live: GSH staff answer in the Q&A group within one business day.
 
 | Where | Use it for |
 | --- | --- |
 | **Q&A group:** the Discussions tab of the Challenge repository, [github.com/GeorgetownSoftwareHouse/billion-cell-challenge/discussions](https://github.com/GeorgetownSoftwareHouse/billion-cell-challenge/discussions) | Questions about Zen, directives, compiling, Flow and the data. Search first; your question may already be answered. |
-| **Announcements:** pinned at the top of the Q&A group | Data corrections, rule clarifications and office-hour times. Watch the repository to get these by email. |
-| **Office hours:** live video sessions every Tuesday and Thursday, 12:00 to 1:00 p.m. US Eastern Time, from January 5, 2027 | Working through problems with GSH staff, screen shared |
+| **Announcements:** pinned at the top of the Q&A group | Data corrections and rule clarifications. Watch the repository to get these by email. |
 | **support@pebblestream.com** | Account or sign-in problems, and anything you can’t share in public |
 | **The Global Excel Summit** at \[Summit contact email\] | Questions about the Entry and Submission forms |
 
