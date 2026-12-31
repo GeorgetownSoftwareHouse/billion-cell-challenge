@@ -116,7 +116,7 @@ Flow runs your compiled model in the cloud, with no row limit. You test your mod
 
 ## Getting help
 
-Ask questions in public so everyone benefits from the answers. Entrants are spread across many time zones, so support is written rather than live: GSH staff answer in the Q&A group within one business day.
+Ask questions in public so everyone benefits from the answers. Entrants are spread across many time zones, so support is written rather than live: GSH staff answer in the Q&A group within one business day. When the same problem comes up more than once, GSH records a short screencast that walks through the fix, pins it in the Q&A group and adds it to the Pebble Stream documentation.
 
 | Where | Use it for |
 | --- | --- |
