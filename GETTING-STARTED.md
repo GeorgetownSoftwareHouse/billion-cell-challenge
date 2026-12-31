@@ -42,7 +42,7 @@ All Challenge data lives in one public GitHub repository: [github.com/Georgetown
 | `…/sample/` (in each folder) | A sample that fits in Excel, for building and testing your model | Under \[50,000\] rows per file |
 | `…/starter/` (in each folder) | A starter exercise: a small model with one step to finish, which earns test access to Flow |  |
 | `…/README.md` (in each folder) | Where the data comes from, its license, what each column means, and known quirks |  |
-| Releases page | The official full datasets, split into files, with checksums | About 0.5 to 2 billion cells per challenge |
+| Releases page | The official full datasets, split into files, with checksums | About 100 to 300 million cells per challenge: several million rows |
 
 **Sample vs official data.** The sample has exactly the same columns as the official data, so a model that works on the sample works on the full data. Judges only accept results from runs on the official data.
 
@@ -107,7 +107,7 @@ Flow runs your compiled model in the cloud, with no row limit. You test your mod
 2. **Test your workflow.** Publish your compiled model and run it on the sample. Flow records each upload as a new version, with the date, time and author. Each entry runs one test at a time; more runs wait in a queue. The test server has limited memory and stops any run after 5 minutes.
 3. **Check the run time.** Run the model on the complete sample. It must finish within the 5-minute limit before you can request a full-scale run, because its time on the sample predicts its time on the official data. Full-scale runs that take longer than 2 hours are stopped.
 4. **Request a full-scale run.** Choose the model version on the test server and request a run at \[run request URL\]. You don’t upload the official data: Pebble Stream runs your model against it, in the order requests arrive. Each entry gets 3 full-scale runs in total, more if the queue allows, and every entry that requests one by March 12, 2027 gets at least one.
-5. **Read the run report.** Pebble Stream sends you the run ID and run report. It shows the cells computed and the time taken for each worksheet, plus the total. Your total must be at least 1,000,000,000.
+5. **Read the run report.** Pebble Stream sends you the run ID and run report. It shows the cells computed and the time taken for each worksheet, plus the total. Your total must be at least 1,000,000,000. It counts every value your model reads, calculates and writes in every spreadsheet the run executes, so the official data itself is smaller than that.
 6. **Note the run ID.** You’ll enter it on the Submission form. Judges use this exact model version and run.
 
 **If a run fails,** Flow returns an errors file listing what stopped it, such as a `fail` check that fired or a value your model didn’t expect. Fix the model in Zen, test it on the sample again, publish a new version and ask for another run. Data quirks that only show up at full scale are common, and handling them well earns modeling points.
