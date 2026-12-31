@@ -52,7 +52,7 @@ All Challenge data lives in one public GitHub repository: [github.com/Georgetown
 
 **People are coded, not named.** In the healthcare data, every clinician’s name and NPI is replaced with a code, such as `C-000123`. The same code is used in both the payments and prescribing files, so you can still join them. Location is given only as the state, the first three digits of the ZIP code (written like 021xx so Excel keeps the zero) and whether the area is metropolitan, micropolitan, a small town or rural. Drug and device companies keep their real names. Don’t try to work out who a coded clinician is, by matching against the original public data or any other way: doing so disqualifies the entry.
 
-**Bringing your own data.** You may add other data that is publicly available and free to use, for example airport locations to join weather readings to flights. Keep your challenge’s official dataset at the center of the entry, cite every added source on the Submission form, and include the added data in your Flow run so judges can rerun it. Don’t add personal information about private individuals.
+**Bringing your own data.** You may add other data that is publicly available and free to use, for example airport locations to join weather readings to flights. You may explore every dataset, but you submit for one challenge: keep that challenge’s official dataset at the center of the entry (the others count as added data), cite every added source on the Submission form, and include the added data in your Flow run so judges can rerun it. Don’t add personal information about private individuals.
 
 ## Step 1: Design your model in Zen
 

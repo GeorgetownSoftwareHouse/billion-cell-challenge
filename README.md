@@ -1,6 +1,6 @@
 # Billion Cell Challenge
 
-Can a spreadsheet model answer a real question from a billion cells of public data? Pick one of five datasets, build your model in Excel with the free Zen add-in, and Georgetown Software House (GSH) runs it on Flow at full scale. The best uses of Pebble Stream share US$4,000 in prizes, presented at the Global Excel Awards in London on May 19, 2027.
+Can a spreadsheet model answer a real question from a billion cells of public data? Explore any of five datasets, build your model in Excel with the free Zen add-in, and Georgetown Software House (GSH) runs it on Flow at full scale. The best uses of Pebble Stream share US$4,000 in prizes, presented at the Global Excel Awards in London on May 19, 2027.
 
 The Challenge is sponsored and hosted by the Global Excel Summit, with technical support from Georgetown Software House, the maker of Pebble Stream. Register on the Challenge page: [Challenge page link].
 
