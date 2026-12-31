@@ -50,7 +50,7 @@ All Challenge data lives in one public GitHub repository: [github.com/Georgetown
 
 **Large files.** The official files are too big for Excel. Don’t open them in Excel. Pebble Stream runs your model against them on Flow (Step 3); you can download them to explore, but you don’t have to.
 
-**People are coded, not named.** In the healthcare data, every clinician’s name and NPI is replaced with a code, such as `C-000123`. The same code is used in both the payments and prescribing files, so you can still join them. Location is given by state only. Drug and device companies keep their real names. Don’t try to work out who a coded clinician is, by matching against the original public data or any other way: doing so disqualifies the entry.
+**People are coded, not named.** In the healthcare data, every clinician’s name and NPI is replaced with a code, such as `C-000123`. The same code is used in both the payments and prescribing files, so you can still join them. Location is given only as the state, the first three digits of the ZIP code (written like 021xx so Excel keeps the zero) and whether the area is metropolitan, micropolitan, a small town or rural. Drug and device companies keep their real names. Don’t try to work out who a coded clinician is, by matching against the original public data or any other way: doing so disqualifies the entry.
 
 **Bringing your own data.** You may add other data that is publicly available and free to use, for example airport locations to join weather readings to flights. Keep your challenge’s official dataset at the center of the entry, cite every added source on the Submission form, and include the added data in your Flow run so judges can rerun it. Don’t add personal information about private individuals.
 
