@@ -112,7 +112,7 @@ Flow runs your compiled model in the cloud, with no row limit. You test your mod
 
 **If a run fails,** Flow returns an errors file listing what stopped it, such as a `fail` check that fired or a value your model didn’t expect. Fix the model in Zen, test it on the sample again, publish a new version and ask for another run. Data quirks that only show up at full scale are common, and handling them well earns modeling points.
 
-**Fair use.** The test Flow server is shared by every entrant. Run on the sample in Zen until the model is right, and use the test server to check your workflow. Efficiency is also a quarter of the score: judges reward models that run the full data quickly and cleanly, without wasted steps or repeated reruns. Prizes go to the best use of Pebble Stream, so reach your conclusions inside the model rather than in a separate tool. Each entry gets 3 full-scale runs in total, each stopped after 2 hours.
+**Fair use.** The test Flow server is shared by every entrant. Run on the sample in Zen until the model is right, and use the test server to check your workflow. Be a good sport: any activity that harms the health of the servers, such as runs built to exhaust memory or time, or repeated automated requests, can cost your entry its access. Efficiency is also a quarter of the score: judges reward models that run the full data quickly and cleanly, without wasted steps or repeated reruns. Prizes go to the best use of Pebble Stream, so reach your conclusions inside the model rather than in a separate tool. Each entry gets 3 full-scale runs in total, each stopped after 2 hours.
 
 ## Getting help
 
