@@ -10,7 +10,7 @@ This repository holds three kinds of material, under different terms.
 
 ## Guides and text: CC BY 4.0
 
-You may share and adapt the guides and READMEs for any purpose, including commercially, as long as you credit "Pebble Stream (Georgetown Software House, Inc.)" and link to this repository. The full license is in [LICENSE](LICENSE).
+You may share and adapt the guides and READMEs for any purpose, including commercially, as long as you credit "Georgetown Software House, Inc. (Pebble Stream)" and link to this repository. The full license is in [LICENSE](LICENSE).
 
 ## Starter exercises: CC0 1.0
 
