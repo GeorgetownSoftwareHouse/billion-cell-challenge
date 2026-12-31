@@ -21,7 +21,7 @@ If you get stuck at any step, ask in the Q&A group (see Getting help).
 | You need | Where to get it |
 | --- | --- |
 | Microsoft Excel (desktop or Excel on the web) with add-ins allowed | Your own Microsoft 365 account; some work accounts block add-ins, so check with your IT team or use a personal account |
-| A free Zen account | Sign up yourself, free, at \[Zen sign-up URL\]; use the same email when you register on the Global Excel Summit’s Entry form |
+| A free Zen account | Sign up yourself, free, at www.pebblestream.com/zen; use the same email when you register on the Global Excel Summit’s Entry form |
 | The Zen add-in | Follow the install steps at docs.pebblestream.com |
 | Access to the Challenge Flow server | Comes with registration: the shared test server (limited memory, one run at a time, runs stop after 5 minutes), with your sign-in emailed within 1 business day. Pebble Stream makes your full-scale runs on the official data on request; you sign in with a one-time code sent to your email |
 | A GitHub account (optional) | Only needed to post in the Q&A group; downloading the data needs no account |
@@ -39,7 +39,7 @@ All Challenge data lives in one public GitHub repository: [github.com/Georgetown
 | `challenge-3-nyc-trips/` | NYC congestion pricing (taxi and ride-hail trips) |  |
 | `challenge-4-weather/` | World weather (daily station readings) |  |
 | `challenge-5-wikipedia/` | World attention (Wikipedia daily page views) |  |
-| `…/sample/` (in each folder) | A sample that fits in Excel, for building and testing your model | Under \[50,000\] rows per file |
+| `…/sample/` (in each folder) | A sample that fits in Excel, for building and testing your model | Under 40,000 rows per file |
 | `…/starter/` (in each folder) | A starter exercise: a small model with one step to finish, which earns test access to Flow |  |
 | `…/README.md` (in each folder) | Where the data comes from, its license, what each column means, and known quirks |  |
 | Releases page | The official full datasets, split into files, with checksums | About 100 to 300 million cells per challenge: several million rows |
@@ -103,10 +103,10 @@ When validation passes and Execute gives the right answers on the sample, the mo
 
 Flow runs your compiled model in the cloud, with no row limit. You test your model and workflow on a shared test server; Pebble Stream runs it against the official data on a larger server and sends you the results and a run report.
 
-1. **Connect.** In the Zen panel, add the Challenge test Flow server, \[test Flow server address\], and connect. Sign in with the one-time code emailed to you.
+1. **Connect.** In the Zen panel, add the Challenge test Flow server, billion-cell-challenge.flow.pebblestream.com, and connect. Sign in with the one-time code emailed to you.
 2. **Test your workflow.** Publish your compiled model and run it on the sample. Flow records each upload as a new version, with the date, time and author. Each entry runs one test at a time; more runs wait in a queue. The test server has limited memory and stops any run after 5 minutes.
 3. **Check the run time.** Run the model on the complete sample. It must finish within the 5-minute limit before you can request a full-scale run, because its time on the sample predicts its time on the official data. Full-scale runs that take longer than 2 hours are stopped.
-4. **Request a full-scale run.** Choose the model version on the test server and request a run at \[run request URL\]. You don’t upload the official data: Pebble Stream runs your model against it, in the order requests arrive. Each entry gets 3 full-scale runs in total, more if the queue allows, and every entry that requests one by March 12, 2027 gets at least one.
+4. **Request a full-scale run.** Choose the model version on the test server and request a run by emailing support@pebblestream.com with your entry name, your challenge number and the model version’s 64-character id. You don’t upload the official data: Pebble Stream runs your model against it, in the order requests arrive. Each entry gets 3 full-scale runs in total, more if the queue allows, and every entry that requests one by March 12, 2027 gets at least one.
 5. **Read the run report.** Pebble Stream sends you the run ID and run report. It shows the cells computed and the time taken for each worksheet, plus the total. Your total must be at least 1,000,000,000. It counts every value your model reads, calculates and writes in every spreadsheet the run executes, so the official data itself is smaller than that.
 6. **Note the run ID.** You’ll enter it on the Submission form. Judges use this exact model version and run.
 
@@ -122,7 +122,7 @@ Ask questions in public so everyone benefits from the answers. GSH staff answer 
 | --- | --- |
 | **Q&A group:** the Discussions tab of the Challenge repository, [github.com/GeorgetownSoftwareHouse/billion-cell-challenge/discussions](https://github.com/GeorgetownSoftwareHouse/billion-cell-challenge/discussions) | Questions about Zen, directives, compiling, Flow and the data. Search first; your question may already be answered. |
 | **Announcements:** pinned at the top of the Q&A group | Data corrections, rule clarifications and office-hour times. Watch the repository to get these by email. |
-| **Office hours:** live video sessions, \[every other Wednesday, 12:00 p.m. ET\], from January 13, 2027 | Working through problems with GSH staff, screen shared |
+| **Office hours:** live video sessions every Tuesday and Thursday, 12:00 to 1:00 p.m. US Eastern Time, from January 5, 2027 | Working through problems with GSH staff, screen shared |
 | **support@pebblestream.com** | Account or sign-in problems, and anything you can’t share in public |
 | **The Global Excel Summit** at \[Summit contact email\] | Questions about the Entry and Submission forms |
 
